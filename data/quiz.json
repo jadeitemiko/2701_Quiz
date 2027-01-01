@@ -1,7 +1,7 @@
 
 {
-    "title": "Quiz",
-    "description": "",
+    "title": "Testquiz",
+    "description": "vibing our way ahead",
     "formUrl": "",
     "slides": [
         {
@@ -15,8 +15,13 @@
             "type": "question",
             "questionNumber": 1,
             "category": "",
-            "question": "",
-            "answers": ["", "", "", ""],
+            "question": "En tillfällig fråga till exempel om klassiska kompositörer?",
+            "answers": [
+                "Kort svar",
+                "Kompositören Wolfgang Amadeus Mozart",
+                "Ett något längre svarsalternativ som behöver radbrytas",
+                "Ett medellångt svarsalternativ"
+            ],
             "correctAnswer": 1,
             "image": "",
             "audio": {
