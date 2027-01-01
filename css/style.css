@@ -416,3 +416,28 @@ margin-top: 24px;
 .presentation-stage:has(.media-left) #next-button {
     grid-column: 4;
 }
+
+/* Audio player */
+.question-audio {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: end;
+    justify-self: center;
+    width: min(100%, 400px);
+}
+
+.slide-content:has(.question-audio) .question-media {
+    align-self: start;
+    margin-bottom: 32px;
+}
+
+/* Audio positioning in alternative media layout */
+.media-left:has(.question-audio) .question-media {
+    align-self: center;
+    margin-bottom: 64px;
+}
+
+.media-left .question-audio {
+    align-self: center;
+    transform: translateY(calc(30vh - 16px));
+}

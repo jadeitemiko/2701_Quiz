@@ -26,21 +26,22 @@
             "correctAnswer": 1,
             "image": "assets/images/placeholder.png",
             "audio": {
-                "type": "",
-                "source": ""
+                "type": "local",
+                "source": "assets/audio/Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg",
+                "startTime": 120
             },
             "video": {
                 "type": "",
                 "source": ""
             },
-            "mediaLayout": "mediaAbove"
+            "mediaLayout": "mediaLeft"
         },
         {
             "id": 3,
             "type": "question",
             "questionNumber": 2,
             "category": "",
-            "question": "En tillfällig fråga till exempel om klassiska kompositörer?",
+            "question": "Ytterligare en fråga om till exempel klassiska kompositörer?",
             "answers": [
                 "Kort svar",
                 "Kompositören Johann Sebastian Bach",

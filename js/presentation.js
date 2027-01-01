@@ -115,6 +115,31 @@ function renderQuestion(slide, content) {
         content.appendChild(image);
     }
 
+    // Render local audio player
+    if (slide.audio?.type === "local" && slide.audio.source) {
+        const audio = document.createElement("audio");
+        audio.src = slide.audio.source;
+        audio.controls = true;
+        audio.preload = "metadata";
+        audio.className = "question-audio";
+        // Set optional audio start time
+audio.addEventListener("loadedmetadata", () => {
+    if (
+        Number.isFinite(slide.audio.startTime) &&
+        slide.audio.startTime >= 0 &&
+        slide.audio.startTime < audio.duration
+    ) {
+        audio.currentTime = slide.audio.startTime;
+    }
+});
+
+        audio.addEventListener("error", () => {
+            console.warn("Could not load audio:", slide.audio.source);
+        });
+
+        content.appendChild(audio);
+    }
+
     const answers = document.createElement("div");
     answers.className = "answers-grid";
 
