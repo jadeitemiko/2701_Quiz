@@ -7,8 +7,9 @@
         {
             "id": 1,
             "type": "heading",
-            "title": "",
-            "description": ""
+            "title": "Musik",
+            "image": "assets/images/placeholder.png",
+            "description": "Allt från kompositörer till årets topphits"
         },
         {
             "id": 2,

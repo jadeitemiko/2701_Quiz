@@ -34,6 +34,8 @@ async function loadQuiz() {
 
 function renderSlide() {
     const slide = quiz.slides[currentSlideIndex];
+    document.getElementById("timer").hidden =
+    slide.type !== "question";
     const content = document.getElementById("slide-content");
 
     content.replaceChildren();
@@ -58,11 +60,27 @@ document.getElementById("slide-counter").textContent =
 
 function renderHeading(slide, content) {
     const title = document.createElement("h1");
+    title.className = "heading-title";
     title.textContent = slide.title;
     content.appendChild(title);
 
+    if (slide.image) {
+        const image = document.createElement("img");
+        image.src = slide.image;
+        image.alt = "Illustration till rubriken";
+        image.className = "heading-image";
+
+        image.addEventListener("error", () => {
+            image.remove();
+            console.warn("Could not load image:", slide.image);
+        });
+
+        content.appendChild(image);
+    }
+
     if (slide.description) {
         const description = document.createElement("p");
+        description.className = "heading-description";
         description.textContent = slide.description;
         content.appendChild(description);
     }
