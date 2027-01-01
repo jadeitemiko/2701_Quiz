@@ -1,6 +1,6 @@
 
 // Shared functionality
-import "./fullscreen.js";
+// import "./fullscreen.js";
 
 // Page-specific functionality
 const page = document.body.dataset.page;

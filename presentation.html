@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -11,36 +10,43 @@
 <body data-page="presentation">
     <main class="presentation">
 
-<header class="presentation-header">
-    <div class="presentation-info">
-        <span id="presentation-title">Quiz</span>
-        <span id="slide-counter">Sida 1 / 10</span>
-    </div>
+        <div class="presentation-stage">
 
-    <div id="timer" class="timer">
-        <span id="timer-value">20</span>
-        <span class="timer-label">sekunder</span>
-    </div>
-</header>
+            <aside class="presentation-sidebar sidebar-left">
+                <div class="presentation-info">
+                    <span id="presentation-title">Quiz</span>
+                    <span id="slide-counter"></span>
+                </div>
 
-        <section id="slide-content" class="slide-content">
-            <h1>Laddar presentation...</h1>
-        </section>
+                <button id="prev-button" class="button arrow-button"
+                    aria-label="Föregående" title="Föregående">
+                    &#10094;
+                </button>
+            </aside>
+
+            <section id="slide-content" class="slide-content">
+                <h1>Laddar presentation...</h1>
+            </section>
+
+            <aside class="presentation-sidebar sidebar-right">
+                <div id="timer" class="timer">
+                    <span id="timer-value">20</span>
+                    <span class="timer-label">sekunder</span>
+                </div>
+
+                <button id="next-button" class="button arrow-button"
+                    aria-label="Nästa" title="Nästa">
+                    &#10095;
+                </button>
+            </aside>
+
+        </div>
 
         <nav class="presentation-controls">
             <a href="index.html" class="button">Startsida</a>
 
-            <button id="prev-button" class="button">
-                Föregående
-            </button>
-
-            <button id="next-button" class="button primary">
-                Nästa
-            </button>
-
-            <button id="fullscreen-button" class="button">
-                Helskärm
-            </button>
+            <!-- Fullscreen control temporarily disabled for MVP -->
+            <button id="fullscreen-button" class="button" hidden>Helskärm</button>
         </nav>
 
     </main>

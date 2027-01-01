@@ -23,7 +23,7 @@
                 "Ett medellångt svarsalternativ"
             ],
             "correctAnswer": 1,
-            "image": "",
+            "image": "assets/images/placeholder.png",
             "audio": {
                 "type": "",
                 "source": ""
@@ -31,7 +31,8 @@
             "video": {
                 "type": "",
                 "source": ""
-            }
+            },
+            "mediaLayout": "mediaAbove"
         }
     ]
 }

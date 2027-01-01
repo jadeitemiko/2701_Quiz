@@ -38,8 +38,14 @@ function renderSlide() {
 
     content.replaceChildren();
 
-    document.getElementById("slide-counter").textContent =
-        `Sida ${currentSlideIndex + 1} / ${quiz.slides.length}`;
+const questionCount = quiz.slides.filter(
+    slide => slide.type === "question"
+).length;
+
+document.getElementById("slide-counter").textContent =
+    slide.type === "question"
+        ? `Fråga ${slide.questionNumber} / ${questionCount}`
+        : "";
 
     if (slide.type === "heading") {
         renderHeading(slide, content);
@@ -64,13 +70,24 @@ function renderHeading(slide, content) {
 
 
 function renderQuestion(slide, content) {
-    const number = document.createElement("p");
-    number.textContent = `Fråga ${slide.questionNumber}`;
-    content.appendChild(number);
 
     const question = document.createElement("h1");
     question.textContent = slide.question;
     content.appendChild(question);
+    // Render question image
+    if (slide.image) {
+        const image = document.createElement("img");
+        image.src = slide.image;
+        image.alt = "Illustration till frågan";
+        image.className = "question-media";
+
+        image.addEventListener("error", () => {
+            image.remove();
+            console.warn("Could not load image:", slide.image);
+        });
+
+        content.appendChild(image);
+    }
 
     const answers = document.createElement("div");
     answers.className = "answers-grid";
