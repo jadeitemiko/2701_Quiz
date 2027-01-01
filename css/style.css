@@ -60,6 +60,9 @@ p {
     text-decoration: none;
     font-weight: 600;
     transition: filter 0.2s;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
 }
 
 .button.primary {
@@ -262,4 +265,13 @@ code {
     #timer-value {
         font-size: clamp(2.5rem, 8vh, 5rem);
     }
+}
+
+
+/* =========================
+   Fullscreen
+   ========================= */
+
+:fullscreen {
+    background: var(--background);
 }

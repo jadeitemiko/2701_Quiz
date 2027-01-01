@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/main.js"></script>
 </head>
-<body>
+<body data-page="home">
     <main class="home">
         <header>
             <h1>Quiz</h1>
@@ -21,15 +21,18 @@
             <p id="quiz-status"></p>
         </section>
 
-        <nav class="menu">
-            <a href="presentation.html" class="button primary">
-                Starta quiz
-            </a>
 
-            <a href="results.html" class="button">
-                Resultat
-            </a>
-        </nav>
+    <nav class="menu">
+        <a href="presentation.html" class="button primary">
+            Starta quiz
+        </a>
+        <a href="results.html" class="button">
+            Resultat
+        </a>
+        <button id="fullscreen-button" class="button">
+            Helskärm
+        </button>
+    </nav>
 
         <footer>
             <p>Redigera ditt quiz i <code>data/quiz.json</code></p>
