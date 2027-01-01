@@ -1,0 +1,22 @@
+
+# Personal AI context - NEVER upload
+/MD-filer (exkludera)/
+
+# Node.js (if introduced later)
+/node_modules/
+/npm-debug.log*
+/yarn-debug.log*
+/pnpm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and temporary files
+.vscode/
+*.log
