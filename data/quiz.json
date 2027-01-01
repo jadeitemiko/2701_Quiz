@@ -1,11 +1,19 @@
 
 {
-    "title": "Quiz testing",
+    "title": "Quiz",
     "description": "",
     "formUrl": "",
-    "questions": [
+    "slides": [
         {
             "id": 1,
+            "type": "heading",
+            "title": "",
+            "description": ""
+        },
+        {
+            "id": 2,
+            "type": "question",
+            "questionNumber": 1,
             "category": "",
             "question": "",
             "answers": ["", "", "", ""],

@@ -15,14 +15,18 @@ async function loadQuiz() {
 
         const quiz = await response.json();
 
-        if (!Array.isArray(quiz.questions)) {
+        if (!Array.isArray(quiz.slides)) {
             throw new Error("Ogiltigt quizformat.");
         }
 
         title.textContent = quiz.title || "Namnlöst quiz";
         description.textContent = quiz.description || "";
 
-        const count = quiz.questions.length;
+        const questions = quiz.slides.filter(
+            slide => slide.type === "question"
+        );
+
+        const count = questions.length;
 
         status.textContent = count === 1
             ? "1 fråga inläst"
