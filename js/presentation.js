@@ -31,11 +31,10 @@ async function loadQuiz() {
     }
 }
 
-
 function renderSlide() {
     const slide = quiz.slides[currentSlideIndex];
     document.getElementById("timer").hidden =
-    slide.type !== "question";
+        slide.type !== "question";
     const content = document.getElementById("slide-content");
 
     content.replaceChildren();
@@ -45,17 +44,20 @@ function renderSlide() {
         "media-left",
         slide.type === "question" &&
         slide.mediaLayout === "mediaLeft" &&
-        Boolean(slide.image)
+        Boolean(
+            slide.image ||
+            (slide.video?.type === "local" && slide.video.source)
+        )
     );
 
-const questionCount = quiz.slides.filter(
-    slide => slide.type === "question"
-).length;
+    const questionCount = quiz.slides.filter(
+        slide => slide.type === "question"
+    ).length;
 
-document.getElementById("slide-counter").textContent =
-    slide.type === "question"
-        ? `Fråga ${slide.questionNumber} / ${questionCount}`
-        : "";
+    document.getElementById("slide-counter").textContent =
+        slide.type === "question"
+            ? `Fråga ${slide.questionNumber} / ${questionCount}`
+            : "";
 
     if (slide.type === "heading") {
         renderHeading(slide, content);
@@ -100,8 +102,33 @@ function renderQuestion(slide, content) {
     const question = document.createElement("h1");
     question.textContent = slide.question;
     content.appendChild(question);
+    // Render local video player
+    if (slide.video?.type === "local" && slide.video.source) {
+        const video = document.createElement("video");
+        video.src = slide.video.source;
+        video.controls = true;
+        video.preload = "metadata";
+        video.className = "question-media";
+
+        // Set optional video start time
+        video.addEventListener("loadedmetadata", () => {
+            if (
+                Number.isFinite(slide.video.startTime) &&
+                slide.video.startTime >= 0 &&
+                slide.video.startTime < video.duration
+            ) {
+                video.currentTime = slide.video.startTime;
+            }
+        });
+
+        video.addEventListener("error", () => {
+            console.warn("Could not load video:", slide.video.source);
+        });
+
+        content.appendChild(video);
+    }
     // Render question image
-    if (slide.image) {
+    if (slide.image && !content.querySelector("video")) {
         const image = document.createElement("img");
         image.src = slide.image;
         image.alt = "Illustration till frågan";
@@ -123,15 +150,15 @@ function renderQuestion(slide, content) {
         audio.preload = "metadata";
         audio.className = "question-audio";
         // Set optional audio start time
-audio.addEventListener("loadedmetadata", () => {
-    if (
-        Number.isFinite(slide.audio.startTime) &&
-        slide.audio.startTime >= 0 &&
-        slide.audio.startTime < audio.duration
-    ) {
-        audio.currentTime = slide.audio.startTime;
-    }
-});
+        audio.addEventListener("loadedmetadata", () => {
+            if (
+                Number.isFinite(slide.audio.startTime) &&
+                slide.audio.startTime >= 0 &&
+                slide.audio.startTime < audio.duration
+            ) {
+                audio.currentTime = slide.audio.startTime;
+            }
+        });
 
         audio.addEventListener("error", () => {
             console.warn("Could not load audio:", slide.audio.source);

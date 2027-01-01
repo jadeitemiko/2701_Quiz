@@ -34,29 +34,30 @@
                 "type": "",
                 "source": ""
             },
-            "mediaLayout": "mediaLeft"
+            "mediaLayout": "mediaTop"
         },
         {
             "id": 3,
             "type": "question",
             "questionNumber": 2,
             "category": "",
-            "question": "Ytterligare en fråga om till exempel klassiska kompositörer?",
+            "question": "Ytterligare en fråga om till exempel klassiska djurarter?",
             "answers": [
-                "Kort svar",
+                "Näbbmus",
                 "Kompositören Johann Sebastian Bach",
                 "Ett något längre svarsalternativ som behöver radbrytas",
                 "Ett medellångt svarsalternativ"
             ],
             "correctAnswer": 1,
-            "image": "assets/images/placeholder.png",
+            "image": "",
             "audio": {
                 "type": "",
                 "source": ""
             },
             "video": {
-                "type": "",
-                "source": ""
+                "type": "local",
+                "source": "assets/video/05-Common_Shrew_Spring_Summer_2021_nX.webm.720p.vp9.webm",
+                "startTime": 15
             },
             "mediaLayout": "mediaLeft"
         }
