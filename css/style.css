@@ -210,7 +210,8 @@ code {
 
 .arrow-button {
     grid-row: 2;
-    align-self: center;
+    align-self: start;
+margin-top: 24px;
     justify-self: center;
     padding: 10px 16px;
     font-size: 1.5rem;
@@ -227,7 +228,7 @@ code {
 
 .presentation-controls {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
@@ -367,4 +368,51 @@ code {
 
 :fullscreen {
     background: var(--background);
+}
+
+/* =========================
+   Alternative media layout
+   ========================= */
+
+.presentation-stage:has(.media-left) {
+    grid-template-columns:
+        100px minmax(0, 1fr) minmax(0, 1.3fr) 100px;
+    grid-template-rows: auto 1fr;
+    column-gap: 12px;
+}
+
+.presentation-stage:has(.media-left) .presentation-info,
+.presentation-stage:has(.media-left) .timer {
+    width: 140px;
+}
+
+.presentation-stage:has(.media-left) .timer {
+    justify-self: end;
+}
+
+.media-left h1 {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.media-left h1 {
+    grid-column: 2 / 4;
+}
+
+.media-left .question-media {
+    grid-column: 2;
+    grid-row: 2;
+    max-height: 60vh;
+}
+
+.media-left .answers-grid {
+    grid-column: 3;
+    grid-row: 2;
+    grid-template-columns: minmax(0, 1fr);
+    align-self: center;
+}
+
+.presentation-stage:has(.media-left) .timer,
+.presentation-stage:has(.media-left) #next-button {
+    grid-column: 4;
 }

@@ -40,6 +40,14 @@ function renderSlide() {
 
     content.replaceChildren();
 
+    // Select media layout
+    content.classList.toggle(
+        "media-left",
+        slide.type === "question" &&
+        slide.mediaLayout === "mediaLeft" &&
+        Boolean(slide.image)
+    );
+
 const questionCount = quiz.slides.filter(
     slide => slide.type === "question"
 ).length;

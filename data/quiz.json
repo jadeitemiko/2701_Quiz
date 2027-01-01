@@ -34,6 +34,30 @@
                 "source": ""
             },
             "mediaLayout": "mediaAbove"
+        },
+        {
+            "id": 3,
+            "type": "question",
+            "questionNumber": 2,
+            "category": "",
+            "question": "En tillfällig fråga till exempel om klassiska kompositörer?",
+            "answers": [
+                "Kort svar",
+                "Kompositören Johann Sebastian Bach",
+                "Ett något längre svarsalternativ som behöver radbrytas",
+                "Ett medellångt svarsalternativ"
+            ],
+            "correctAnswer": 1,
+            "image": "assets/images/placeholder.png",
+            "audio": {
+                "type": "",
+                "source": ""
+            },
+            "video": {
+                "type": "",
+                "source": ""
+            },
+            "mediaLayout": "mediaLeft"
         }
     ]
 }
