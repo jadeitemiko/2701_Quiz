@@ -1,0 +1,24 @@
+
+{
+    "title": "Quiz testing",
+    "description": "",
+    "formUrl": "",
+    "questions": [
+        {
+            "id": 1,
+            "category": "",
+            "question": "",
+            "answers": ["", "", "", ""],
+            "correctAnswer": 1,
+            "image": "",
+            "audio": {
+                "type": "",
+                "source": ""
+            },
+            "video": {
+                "type": "",
+                "source": ""
+            }
+        }
+    ]
+}
