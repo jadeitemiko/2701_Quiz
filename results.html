@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Resultat</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/results.js"></script>
+</head>
+<body data-page="results">
+    <main class="home">
+        <header>
+            <h1>Quizresultat</h1>
+            <p>Importera resultat från Google Forms.</p>
+        </header>
+
+    <section id="import-panel" class="quiz-info">
+            <label for="csv-file">Välj CSV-fil</label>
+            <input type="file" id="csv-file" accept=".csv,text/csv">
+            <p id="import-status">Ingen fil vald.</p>
+        </section>
+
+        <section id="results-content" hidden>
+        </section>
+
+        <nav class="menu">
+            <button id="show-results-button" class="button primary" disabled>
+                Visa resultat
+            </button>
+            <button id="new-import-button" class="button" hidden>
+            Importera ny fil
+            </button>
+            <a href="index.html" class="button">Startsida</a>
+        </nav>
+    </main>
+</body>
+</html>

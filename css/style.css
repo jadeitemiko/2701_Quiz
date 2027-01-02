@@ -463,3 +463,70 @@ margin-top: 24px;
     font-size: 1.1rem;
     margin-bottom: 0;
 }
+
+/* Results page */
+body[data-page="results"] .home {
+    width: min(100% - 48px, 1100px);
+}
+
+/* Winner celebration */
+.winner-section {
+    padding: 24px;
+    margin-bottom: 24px;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+}
+
+.winner-celebration {
+    font-size: clamp(2rem, 4vw, 4rem);
+    color: #fbbf24;
+}
+
+.winner-section h2 {
+    font-size: 2rem;
+    margin: 8px 0;
+}
+
+.winner-names {
+    font-size: clamp(2rem, 4vw, 4rem);
+    font-weight: 700;
+    color: var(--text);
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.winner-score {
+    font-size: 1.8rem;
+    color: #fbbf24;
+    margin: 8px 0;
+}
+
+/* Results table */
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: clamp(1.2rem, 2vw, 2rem);
+    margin-bottom: 24px;
+}
+
+.results-table th,
+.results-table td {
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.results-table th {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.results-table td:nth-child(2),
+.results-table th:nth-child(2) {
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.results-table td:last-child {
+    font-variant-numeric: tabular-nums;
+}
