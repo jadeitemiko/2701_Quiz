@@ -1,7 +1,6 @@
 
 # Personal AI context - NEVER upload
 /MD-filer (exkludera)/
-/Testfiler (exkludera)/
 
 # Node.js (if introduced later)
 /node_modules/
@@ -21,3 +20,9 @@ desktop.ini
 # Editor and temporary files
 .vscode/
 *.log
+
+# Test answers etc
+/Testfiler (exkludera)/
+
+# Private quiz content and media
+/private/
