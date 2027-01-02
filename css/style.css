@@ -87,8 +87,12 @@ code {
 .home {
     width: min(100% - 40px, 600px);
     margin: 0 auto;
-    padding: 80px 0;
+    padding: 20px 0;
     text-align: center;
+}
+
+.home header h1 {
+    margin-top: 0;
 }
 
 .quiz-info {
@@ -440,4 +444,22 @@ margin-top: 24px;
 .media-left .question-audio {
     align-self: center;
     transform: translateY(calc(30vh - 16px));
+}
+
+/* QR code on home page */
+#quiz-qr {
+    margin-top: 24px;
+}
+
+#quiz-qr-image {
+    display: block;
+    width: min(100%, 300px);
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+#quiz-qr p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
 }

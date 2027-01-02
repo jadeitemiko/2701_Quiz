@@ -3,6 +3,7 @@
     "title": "Testquiz",
     "description": "vibing our way ahead",
     "formUrl": "",
+    "qrImage": "",
     "slides": [
         {
             "id": 1,

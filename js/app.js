@@ -14,6 +14,19 @@ async function loadQuiz() {
 
         title.textContent = quiz.title || "Namnlöst quiz";
         description.textContent = quiz.description || "";
+        // Display optional QR code
+const qrContainer = document.getElementById("quiz-qr");
+const qrImage = document.getElementById("quiz-qr-image");
+
+if (quiz.qrImage) {
+    qrImage.src = quiz.qrImage;
+    qrContainer.hidden = false;
+
+    qrImage.addEventListener("error", () => {
+        qrContainer.hidden = true;
+        console.warn("Could not load QR image:", quiz.qrImage);
+    });
+}
 
         const questions = quiz.slides.filter(
             slide => slide.type === "question"
