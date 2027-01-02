@@ -1,3 +1,4 @@
+import { fetchQuiz } from "./quiz-loader.js";
 
 async function loadQuiz() {
     const title = document.getElementById("quiz-title");
@@ -5,15 +6,7 @@ async function loadQuiz() {
     const status = document.getElementById("quiz-status");
 
     try {
-        const response = await fetch("data/quiz.json", {
-            cache: "no-store"
-        });
-
-        if (!response.ok) {
-            throw new Error("Kunde inte läsa quiz.json.");
-        }
-
-        const quiz = await response.json();
+        const quiz = await fetchQuiz();
 
         if (!Array.isArray(quiz.slides)) {
             throw new Error("Ogiltigt quizformat.");

@@ -7,21 +7,21 @@
         {
             "id": 1,
             "type": "heading",
-            "title": "Musik",
+            "title": "Music",
             "image": "assets/images/placeholder.png",
-            "description": "Allt från kompositörer till årets topphits"
+            "description": "Everything from composers to top hits of the year"
         },
         {
             "id": 2,
             "type": "question",
             "questionNumber": 1,
             "category": "",
-            "question": "En tillfällig fråga till exempel om klassiska kompositörer?",
+            "question": "A trial question about classic composers?",
             "answers": [
-                "Kort svar",
-                "Kompositören Wolfgang Amadeus Mozart",
-                "Ett något längre svarsalternativ som behöver radbrytas",
-                "Ett medellångt svarsalternativ"
+                "Short answer",
+                "Composer Wolfgang Amadeus Mozart",
+                "A considerable longer answer that surely needs line breaks",
+                "A middle length answer"
             ],
             "correctAnswer": 1,
             "image": "assets/images/placeholder.png",
@@ -41,12 +41,12 @@
             "type": "question",
             "questionNumber": 2,
             "category": "",
-            "question": "Ytterligare en fråga om till exempel klassiska djurarter?",
+            "question": "Another test question but this about animal species?",
             "answers": [
-                "Näbbmus",
-                "Kompositören Johann Sebastian Bach",
-                "Ett något längre svarsalternativ som behöver radbrytas",
-                "Ett medellångt svarsalternativ"
+                "Shrews",
+                "Composer Johann Sebastian Bach",
+                "A considerably longer answer, even though shrews are too small for line-breaks",
+                "A mid-sized reply alternative"
             ],
             "correctAnswer": 1,
             "image": "",

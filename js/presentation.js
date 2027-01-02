@@ -1,18 +1,10 @@
-
+import { fetchQuiz } from "./quiz-loader.js";
 let quiz;
 let currentSlideIndex = 0;
 
 async function loadQuiz() {
     try {
-        const response = await fetch("data/quiz.json", {
-            cache: "no-store"
-        });
-
-        if (!response.ok) {
-            throw new Error("Kunde inte läsa quiz.json.");
-        }
-
-        quiz = await response.json();
+        quiz = await fetchQuiz();
 
         if (!Array.isArray(quiz.slides) || quiz.slides.length === 0) {
             throw new Error("Quizet saknar presentationssidor.");
